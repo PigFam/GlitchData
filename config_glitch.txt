@@ -11,4 +11,4 @@
 # 예시:
 #   접속자수주소: https://example.com/count_glitch.jsp
 # ----- 아래부터 실제 데이터 -----
-접속자수주소:
+접속자수주소: https://drj2012.cafe24.com/count_glitch.jsp
